@@ -1,0 +1,14 @@
+__pycache__
+.pytest_cache
+.venv
+venv
+env
+*.pyc
+*.pyo
+.ipynb_checkpoints
+.DS_Store
+.git
+build
+dist
+tests
+.env
